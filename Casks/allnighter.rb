@@ -1,6 +1,6 @@
 cask "allnighter" do
-  version "0.1.14"
-  sha256 "3a0c0448ed32b24105257c2897ce6f041a5c2306a64d9379bec22b77a26fb489"
+  version "0.1.15"
+  sha256 "99186e2886b536f57d94bb5d06f9c755245ba42b6f6d6a3d8c34f71250373d60"
 
   url "https://github.com/retrokidworks/allnighter/releases/download/v#{version}/Allnighter-#{version}.dmg"
   name "Allnighter"
